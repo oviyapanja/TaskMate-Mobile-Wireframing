@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<title>TaskMate Task Details</title>
+<rect width="390" height="844" fill="#F8FAFC"/>
+<rect x="10" y="10" width="370" height="824" rx="28" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+<text x="30" y="38" font-family="Arial" font-size="12" fill="#172033">9:41</text>
+<text x="325" y="38" font-family="Arial" font-size="12" fill="#172033">● ● ▰</text>
+
+<text x="30" y="95" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2457C5">‹  Back</text>
+<text x="30" y="145" font-family="Arial, sans-serif" font-size="25" font-weight="bold" fill="#172033">Task details</text>
+<rect x="30" y="180" width="330" height="230" rx="16" fill="#EEF3FF" stroke="#EEF3FF" stroke-width="1"/>
+<text x="52" y="220" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#172033">DBMS Assignment</text>
+<text x="52" y="258" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#64748B">CATEGORY</text>
+<text x="52" y="280" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#172033">College</text>
+<text x="52" y="318" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#64748B">DUE DATE</text>
+<text x="52" y="340" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#172033">28 December 2026</text>
+<text x="52" y="378" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#64748B">PRIORITY</text>
+<text x="52" y="400" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#B45309">High</text>
+<text x="30" y="460" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#172033">Notes</text>
+<text x="30" y="488" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#64748B">Complete normalization questions.</text>
+<rect x="30" y="565" width="330" height="48" rx="12" fill="#2457C5" stroke="#2457C5" stroke-width="1"/><text x="195" y="595" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">Mark as Completed</text>
+<text x="195" y="655" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2457C5">Edit task</text>
+</svg>

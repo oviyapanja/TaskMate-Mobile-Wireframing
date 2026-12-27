@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<title>TaskMate Home Dashboard</title>
+<rect width="390" height="844" fill="#F8FAFC"/>
+<rect x="10" y="10" width="370" height="824" rx="28" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+<text x="30" y="38" font-family="Arial" font-size="12" fill="#172033">9:41</text>
+<text x="325" y="38" font-family="Arial" font-size="12" fill="#172033">● ● ▰</text>
+
+<text x="30" y="92" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#172033">Good morning, Ananya!</text>
+<text x="30" y="118" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B">Here is your study plan for today.</text>
+<rect x="30" y="145" width="330" height="94" rx="14" fill="#EEF3FF" stroke="#EEF3FF" stroke-width="1"/>
+<text x="48" y="177" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#2457C5">TODAY&#x27;S OVERVIEW</text>
+<text x="48" y="211" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#172033">3 due today</text>
+<text x="225" y="211" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#64748B">5 pending</text>
+<text x="30" y="282" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#172033">Upcoming tasks</text>
+<rect x="30" y="300" width="330" height="82" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="48" y="330" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#172033">DBMS Assignment</text>
+<text x="48" y="353" font-family="Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B">College  •  Today</text>
+<text x="315" y="345" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#B45309">HIGH</text>
+<rect x="30" y="395" width="330" height="82" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="48" y="425" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#172033">Java Practice</text>
+<text x="48" y="448" font-family="Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B">Study  •  Tomorrow</text>
+<text x="315" y="440" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#2457C5">MED</text>
+<rect x="30" y="490" width="330" height="82" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="48" y="520" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#172033">Mini Project</text>
+<text x="48" y="543" font-family="Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B">Project  •  29 Dec</text>
+<text x="315" y="535" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#64748B">LOW</text>
+<rect x="30" y="610" width="330" height="50" rx="12" fill="#2457C5" stroke="#2457C5" stroke-width="1"/>
+<text x="195" y="641" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">+  Add New Task</text>
+<rect x="22" y="760" width="346" height="58" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><text x="54" y="795" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#2457C5">⌂</text><text x="48" y="810" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#2457C5">Home</text><text x="179" y="795" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#64748B">▥</text><text x="173" y="810" font-family="Arial, sans-serif" font-size="9" font-weight="normal" fill="#64748B">Progress</text><text x="304" y="795" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#64748B">○</text><text x="298" y="810" font-family="Arial, sans-serif" font-size="9" font-weight="normal" fill="#64748B">Profile</text>
+</svg>
